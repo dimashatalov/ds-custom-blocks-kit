@@ -1,0 +1,15 @@
+{
+  "apiVersion": 3,
+  "name": "ds-custom-blocks-kit/page-content-for-template",
+  "version": "1.0.0",
+  "title": "Page Content For Template",
+  "category": "ds-page-blocks",
+  "description": "A placeholder for page content in a page template.",
+  "textdomain": "ds-custom-blocks-kit",
+  "editorScript": "ds-custom-blocks-kit-gutenberg",
+  "editorStyle": "ds-custom-blocks-kit-style",
+  "style": "ds-custom-blocks-kit-style",
+  "supports": {
+    "html": false
+  }
+}

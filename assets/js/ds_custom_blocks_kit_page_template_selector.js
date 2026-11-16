@@ -1,0 +1,1 @@
+(function(){new class{register(){document.addEventListener(`change`,e=>{let t=e.target;if(!(t instanceof HTMLSelectElement)||!t.matches(`[data-page-template-select]`))return;let n=(t.closest(`.inside`)??document).querySelector(`[data-page-template-explicit]`);n&&(n.value=`1`)})}}().register()})();

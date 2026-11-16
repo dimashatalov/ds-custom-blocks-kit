@@ -1,0 +1,42 @@
+{
+  "apiVersion": 3,
+  "name": "ds-custom-blocks-kit/page-block",
+  "version": "1.0.0",
+  "title": "Page Block",
+  "category": "ds-page-blocks",
+  "description": "A placeholder page block.",
+  "textdomain": "ds-custom-blocks-kit",
+  "editorScript": "ds-custom-blocks-kit-gutenberg",
+  "editorStyle": "ds-custom-blocks-kit-style",
+  "style": "ds-custom-blocks-kit-style",
+  "attributes": {
+    "blockId": {
+      "type": "string"
+    },
+    "templateId": {
+      "type": "string",
+      "default": "default"
+    },
+    "templateSlug": {
+      "type": "string",
+      "default": "default"
+    },
+    "templateName": {
+      "type": "string"
+    },
+    "payload": {
+      "type": "object"
+    },
+    "align": {
+      "type": "string",
+      "default": "full"
+    }
+  },
+  "supports": {
+    "align": [
+      "wide",
+      "full"
+    ],
+    "html": false
+  }
+}

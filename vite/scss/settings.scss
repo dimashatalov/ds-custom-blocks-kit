@@ -1,0 +1,266 @@
+.ds-custom-blocks-kit-settings {
+	--ds-cbk-border: #dcdcde;
+	--ds-cbk-muted: #646970;
+	--ds-cbk-danger: #b32d2e;
+
+	.nav-tab-wrapper {
+		margin-bottom: 20px;
+	}
+
+	&__panel {
+		padding: 20px;
+		border: 1px solid var(--ds-cbk-border);
+		background: #fff;
+	}
+
+	&__section-heading {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 24px;
+		margin-bottom: 18px;
+
+		h2 {
+			margin: 0 0 6px;
+		}
+
+		p {
+			margin: 0;
+			color: var(--ds-cbk-muted);
+		}
+	}
+
+	&__setting {
+		display: flex;
+		align-items: center;
+		gap: 8px;
+		margin: 18px 0 8px;
+
+		input {
+			margin: 0;
+		}
+	}
+
+	&__toolbar {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: end;
+		gap: 10px;
+		margin-bottom: 14px;
+
+		label {
+			display: flex;
+			flex-direction: column;
+			gap: 4px;
+		}
+
+		input[type='search'] {
+			width: min(360px, calc(100vw - 64px));
+		}
+	}
+
+	input[type='text'],
+	input[type='search'],
+	select {
+		max-width: 600px;
+	}
+
+	button {
+		max-width: 200px;
+	}
+
+	&__table-shell {
+		width: 100%;
+		overflow-x: auto;
+		border: 1px solid var(--ds-cbk-border);
+		border-radius: 4px;
+	}
+
+	[data-template-table],
+	[data-category-table] {
+		min-width: 680px;
+	}
+
+	[data-template-table] .st-header,
+	[data-template-table] .st-row__cells {
+		display: grid;
+		grid-template-columns: minmax(180px, 2fr) minmax(120px, 1.2fr) minmax(90px, 0.8fr) minmax(150px, 1.2fr) minmax(190px, 1.7fr);
+	}
+
+	[data-category-table] .st-header,
+	[data-category-table] .st-row__cells {
+		display: grid;
+		grid-template-columns: minmax(180px, 2fr) minmax(110px, 1fr) minmax(190px, 1.5fr);
+	}
+
+	[data-template-table] .st-header-cell,
+	[data-template-table] .st-cell,
+	[data-category-table] .st-header-cell,
+	[data-category-table] .st-cell {
+		box-sizing: border-box;
+		width: auto;
+		min-width: 0;
+		padding: 10px 12px;
+	}
+
+	.st-header {
+		background: #f6f7f7;
+		font-weight: 600;
+	}
+
+	.st-row {
+		border-top: 1px solid var(--ds-cbk-border);
+	}
+
+	.st-cell__wrapper {
+		overflow-wrap: anywhere;
+	}
+
+	&__row-actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 12px;
+	}
+
+	&__delete {
+		color: var(--ds-cbk-danger) !important;
+	}
+
+	&__categories {
+		margin-top: 36px;
+		padding-top: 26px;
+		border-top: 1px solid var(--ds-cbk-border);
+	}
+
+	&__search {
+		display: block;
+		margin-bottom: 12px;
+	}
+
+	&__dialog {
+		width: min(680px, calc(100vw - 64px));
+		max-width: 680px;
+		max-height: 90vh;
+		padding: 0;
+		border: 1px solid var(--ds-cbk-border);
+		border-radius: 8px;
+		box-shadow: 0 16px 48px rgb(0 0 0 / 24%);
+		font: inherit;
+
+		&::backdrop {
+			background: rgb(0 0 0 / 42%);
+		}
+
+		form {
+			max-height: 90vh;
+			overflow-y: auto;
+			padding: 24px;
+			scrollbar-color: #6c7781 #f0f0f1;
+			scrollbar-width: thin;
+
+			&::-webkit-scrollbar {
+				width: 2px;
+			}
+
+			&::-webkit-scrollbar-thumb {
+				background: #6c7781;
+			}
+		}
+
+		header,
+		footer {
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			gap: 12px;
+		}
+
+		header {
+			margin-bottom: 22px;
+		}
+
+		header h2 {
+			margin: 0;
+		}
+
+		label {
+			display: flex;
+			flex-direction: column;
+			align-items: flex-start;
+			gap: 7px;
+			margin-bottom: 18px;
+		}
+
+		input[type='text'],
+		select {
+			width: min(100%, 600px);
+		}
+
+		footer {
+			justify-content: flex-end;
+			margin-top: 24px;
+		}
+	}
+
+	&__image-field {
+		display: flex;
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 7px;
+		margin-bottom: 18px;
+	}
+
+	&__dialog--small {
+		max-width: 480px;
+	}
+
+	&__image-field > span {
+		font-weight: 600;
+	}
+
+	&__image-field small {
+		color: var(--ds-cbk-muted);
+	}
+
+	&__image-field [data-template-image-preview] {
+		display: flex;
+		align-items: center;
+		gap: 12px;
+
+		&[hidden] {
+			display: none;
+		}
+
+		img {
+			width: 96px;
+			height: 72px;
+			object-fit: cover;
+			border: 1px solid var(--ds-cbk-border);
+			border-radius: 4px;
+		}
+	}
+
+	&__image-actions {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 14px;
+	}
+
+	&__dialog-message {
+		color: var(--ds-cbk-danger);
+	}
+}
+
+@media (max-width: 782px) {
+	.ds-custom-blocks-kit-settings {
+		&__panel {
+			padding: 14px;
+		}
+
+		&__section-heading {
+			align-items: flex-start;
+			flex-direction: column;
+		}
+	}
+}

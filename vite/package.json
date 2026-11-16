@@ -1,0 +1,14 @@
+{
+  "name": "ds-custom-blocks-kit",
+  "private": true,
+  "type": "module",
+  "scripts": {
+		"dev": "node scripts/watch.mjs",
+		"build": "vite build && vite build --config settings.config.ts && vite build --config page-template-selector.config.ts && node scripts/copy-simple-tables.mjs"
+  },
+  "devDependencies": {
+    "sass": "^1.105.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.4"
+  }
+}
