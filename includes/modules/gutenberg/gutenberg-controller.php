@@ -120,6 +120,7 @@ final class GutenbergController
 					'renameCategory'     => 'ds_cbk_rename_category',
 					'deleteCategory'     => 'ds_cbk_delete_category',
 					'searchObjects'      => 'ds_cbk_search_objects',
+					'resolveObject'      => 'ds_cbk_resolve_object',
 					'uploadTemplateImage' => 'ds_cbk_upload_template_image',
 				],
 			]

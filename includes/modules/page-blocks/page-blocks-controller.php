@@ -26,6 +26,7 @@ final class PageBlocksController
 		add_action( 'wp_ajax_ds_cbk_rename_category', [ $this, 'rename_category' ] );
 		add_action( 'wp_ajax_ds_cbk_delete_category', [ $this, 'delete_category' ] );
 		add_action( 'wp_ajax_ds_cbk_search_objects', [ $this, 'search_objects' ] );
+		add_action( 'wp_ajax_ds_cbk_resolve_object', [ $this, 'resolve_object' ] );
 		add_action( 'wp_ajax_ds_cbk_upload_template_image', [ $this, 'upload_template_image' ] );
 	}
 
@@ -99,6 +100,16 @@ final class PageBlocksController
 				absint( $_POST['page'] ?? 1 ),
 				absint( $_POST['selectedId'] ?? 0 ),
 				sanitize_key( wp_unslash( (string) ( $_POST['selectedType'] ?? '' ) ) )
+			)
+		);
+	}
+
+	public function resolve_object(): void
+	{
+		$this->respond(
+			fn (): ?array => $this->object_search_service->resolve(
+				absint( $_POST['id'] ?? 0 ),
+				sanitize_key( wp_unslash( (string) ( $_POST['type'] ?? '' ) ) )
 			)
 		);
 	}

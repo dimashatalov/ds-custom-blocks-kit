@@ -22,6 +22,7 @@ export interface PageBlockTemplatesConfig
 		renameCategory: string;
 		deleteCategory: string;
 		searchObjects: string;
+		resolveObject: string;
 		uploadTemplateImage: string;
 	};
 }

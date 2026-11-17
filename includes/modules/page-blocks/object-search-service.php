@@ -15,6 +15,11 @@ final class ObjectSearchService
 		return $this->language_service->active_language();
 	}
 
+	public function resolve( int $id, string $type ): ?array
+	{
+		return $this->resolve_selected( $id, $type, $this->active_language() );
+	}
+
 	public function search(
 		string $search,
 		string $filter,

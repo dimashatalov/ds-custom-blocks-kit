@@ -6,6 +6,14 @@ export class ObjectSelectorApiService
 {
 	private readonly api = new AdminApiService();
 
+	resolve( selected: ObjectReferenceModel ): Promise<ObjectSelectorResponseModel['selected']>
+	{
+		return this.api.request<ObjectSelectorResponseModel['selected']>( templateConfig.actions.resolveObject, {
+			id: selected.id,
+			type: selected.type,
+		} );
+	}
+
 	search(
 		search: string,
 		filter: string,
