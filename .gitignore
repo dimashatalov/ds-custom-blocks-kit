@@ -1,3 +1,17 @@
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Vite dependencies and local build cache
 /vite/node_modules/
 /vite/.vite/
 *.tsbuildinfo
+/vite/npm-debug.log*
+
+# Local logs
+*.log
